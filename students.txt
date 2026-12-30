@@ -1,0 +1,24 @@
+1. Roll No: 101
+   Name: Arun Kumar
+   Department: Computer Science
+   Year: 2
+
+2. Roll No: 102
+   Name: Priya Sharma
+   Department: Information Technology
+   Year: 3
+
+3. Roll No: 103
+   Name: Rahul Kumar
+   Department: Electronics
+   Year: 1
+
+4. Roll No: 104
+   Name: Divya Raj
+   Department: Computer Science
+   Year: 2
+
+5. Roll No: 105
+   Name: Karthik S
+   Department: Mechanical Engineering
+   Year: 3
